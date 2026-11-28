@@ -17,7 +17,7 @@ Static site for Wealth Success Digital. Plain HTML, CSS and a little JavaScript.
 
 ## Before going live
 
-1. **Contact form.** Create a free form at formspree.io, copy its ID, and replace `YOUR_FORM_ID` in `contact.html`. Until then the form shows an error message that points visitors to your email.
+1. **Contact form.** Connected to Formspree form `myewapyj` (submissions go to brian@wealthsuccessdigital.com).
 2. **Headshot.** Replace the `[Headshot]` circles on `index.html` and `about.html` with an `<img>` of you.
 3. **FAQ placeholders.** Fill in pricing and turnaround answers in `seo.html` and `video.html` (search for `[Your`).
 
