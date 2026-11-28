@@ -59,12 +59,9 @@
       .then(function (r) {
         if (!r.ok) throw new Error('Request failed');
         var first = (form.elements.namedItem('name').value || '').trim().split(' ')[0];
-        document.getElementById('thanks-name').textContent = first || 'there';
+        try { sessionStorage.setItem('wsdFirstName', first); } catch (err) {}
         form.reset();
-        form.hidden = true;
-        thanks.hidden = false;
-        thanks.focus && thanks.setAttribute('tabindex', '-1');
-        thanks.focus();
+        window.location.href = '/thank-you';
       })
       .catch(function () { error.hidden = false; })
       .then(function () { button.disabled = false; button.textContent = 'Send message'; });
@@ -74,4 +71,13 @@
     form.hidden = false;
     form.querySelector('input').focus();
   });
+})();
+
+// Thank-you page: greet by first name if we have it
+(function () {
+  var el = document.getElementById('thanks-name');
+  if (!el || document.getElementById('contact-form')) return;
+  var first = '';
+  try { first = sessionStorage.getItem('wsdFirstName') || ''; sessionStorage.removeItem('wsdFirstName'); } catch (err) {}
+  if (first) el.textContent = ', ' + first;
 })();
