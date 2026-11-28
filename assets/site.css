@@ -1,0 +1,31 @@
+body{margin:0;background:#f7f7f2}
+
+a{color:#1a472a}
+a:hover{color:#0f2e1a}
+
+h1,h2,h3,p{margin:0}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+
+@media (max-width:760px){.wrap{padding:0 20px}
+.hide-sm{display:none !important}
+}
+
+input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid #8a6d12;outline-offset:2px}
+.skip-link{position:absolute;left:-9999px;top:8px;background:#1a472a;color:#fff;padding:8px 16px;border-radius:8px;z-index:10}
+.skip-link:focus{left:8px}
+img{max-width:100%}
+summary{list-style-position:outside}
+
+.menu-btn{display:none}
+@media (max-width:760px){
+  h1{font-size:40px !important;line-height:44px !important}
+  h2{font-size:30px !important;line-height:36px !important}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:1.5px solid #1a472a;border-radius:9999px;background:transparent;color:#1a472a;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+  .site-nav{display:none !important;order:3;width:100%;flex-direction:column;gap:16px !important;padding:8px 0 20px}
+  .site-nav.open{display:flex !important}
+  .book-btn{display:none !important}
+  header .wrap{gap:12px !important}
+  .brand-name{font-size:15px !important}
+}
+[hidden]{display:none !important}
