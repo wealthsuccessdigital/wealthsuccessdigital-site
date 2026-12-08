@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Detector | Wealth Success Digital</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Private AI detection tool.">
+<meta name="theme-color" content="#1a472a">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;family=Inter:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<div style="font-family:Inter,'Segoe UI',system-ui,sans-serif;color:#13201a;background:#f7f7f2;width:100%">
+<header style="border-bottom:1px solid #d5ddd7">
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:80px;flex-wrap:wrap">
+<a href="/" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#13201a">
+<img src="/assets/logo.webp" alt="" style="width:44px;height:44px;border-radius:9999px;object-fit:cover">
+<span class="brand-name" style="font-family:Poppins,Arial,sans-serif;font-weight:600;font-size:17px">Wealth Success Digital</span>
+</a>
+<nav aria-label="Main" id="site-nav" class="site-nav" style="display:flex;gap:32px;font-size:14px;font-weight:600">
+<a href="/" style="color:#13201a;text-decoration:none;padding-bottom:4px;border-bottom:2px solid transparent">Home</a>
+<a href="/seo-aeo" style="color:#13201a;text-decoration:none;padding-bottom:4px;border-bottom:2px solid transparent">SEO/AI Search</a>
+<a href="/video" style="color:#13201a;text-decoration:none;padding-bottom:4px;border-bottom:2px solid transparent">Video</a>
+<a href="/tracking" style="color:#13201a;text-decoration:none;padding-bottom:4px;border-bottom:2px solid transparent">Tracking</a>
+<a href="/about" style="color:#13201a;text-decoration:none;padding-bottom:4px;border-bottom:2px solid transparent">Who Are We?</a>
+</nav>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<a href="/contact" class="book-btn" style="background:#1a472a;color:#ffffff;text-decoration:none;font-size:14px;font-weight:600;padding:12px 24px;border-radius:8px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">Book a call</a>
+</div>
+</header>
+<main id="main">
+<section class="wrap" style="padding-top:56px;padding-bottom:96px;max-width:860px;display:flex;flex-direction:column;gap:24px">
+<h1 style="font-family:Poppins,Arial,sans-serif;font-size:48px;line-height:54px;font-weight:600">AI Detector</h1>
+<form id="detect-form" style="display:flex;flex-direction:column;gap:16px">
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;max-width:320px">Passcode
+<input name="passcode" type="password" required autocomplete="current-password" style="font:inherit;font-weight:400;font-size:16px;line-height:24px;padding:12px 14px;border:1.5px solid #d5ddd7;border-radius:8px;background:#ffffff;color:#13201a;box-sizing:border-box;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">Text to check
+<textarea name="text" rows="14" required style="font:inherit;font-weight:400;font-size:16px;line-height:24px;padding:12px 14px;border:1.5px solid #d5ddd7;border-radius:8px;background:#ffffff;color:#13201a;box-sizing:border-box;width:100%;resize:vertical"></textarea></label>
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<span id="word-count" style="font-size:14px;color:#4a5a50">0 words (50 to 2,000)</span>
+<button type="submit" style="background:#1a472a;color:#ffffff;border:0;font:inherit;font-size:14px;font-weight:600;padding:14px 28px;border-radius:8px;min-height:44px;cursor:pointer">Check text</button>
+</div>
+</form>
+<p id="detect-error" role="alert" hidden style="color:#9b1c1c;font-size:15px"></p>
+<div id="detect-result" aria-live="polite" hidden style="background:#e6efe8;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:16px">
+<h2 id="headline" style="font-family:Poppins,Arial,sans-serif;font-size:24px;line-height:32px;font-weight:600"></h2>
+<dl id="scores" style="display:flex;flex-wrap:wrap;gap:32px;margin:0"></dl>
+<p style="font-size:13px;line-height:20px;color:#4a5a50">Percentages are the share of the text in each category, not the probability that AI wrote it. Detectors can be wrong.</p>
+<div id="segments" style="display:flex;flex-direction:column;gap:12px"></div>
+</div>
+</section>
+</main>
+<footer style="background:#0b0b0b;color:#eef2ee">
+<div class="wrap" style="padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center">
+<div style="display:flex;align-items:center;gap:12px">
+<img src="/assets/logo.webp" alt="Wealth Success Digital" style="width:40px;height:40px;border-radius:9999px;object-fit:cover">
+<span style="font-size:13px;line-height:18px;color:#a3b2a8">© 2026 Wealth Success Digital · Temecula, CA</span>
+</div>
+<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:24px;font-size:14px">
+<a href="/seo-aeo" style="color:#eef2ee">SEO/AI Search</a>
+<a href="/video" style="color:#eef2ee">Video</a>
+<a href="/tracking" style="color:#eef2ee">Tracking</a>
+<a href="/about" style="color:#eef2ee">Who Are We?</a>
+<a href="/contact" style="color:#eef2ee">Contact</a>
+</nav>
+<div style="display:flex;gap:16px;align-items:center">
+<a href="https://www.linkedin.com/company/wealth-success-ltd" target="_blank" rel="noopener" aria-label="Wealth Success Digital on LinkedIn" style="color:#eef2ee;display:inline-flex"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+<a href="https://www.youtube.com/channel/UCuT7aidCoidWuYIYFi_-GSw" target="_blank" rel="noopener" aria-label="Wealth Success Digital on YouTube" style="color:#eef2ee;display:inline-flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+<a href="https://www.instagram.com/wealthsuccessdigital" target="_blank" rel="noopener" aria-label="Wealth Success Digital on Instagram" style="color:#eef2ee;display:inline-flex"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/></svg></a>
+</div>
+</div>
+</footer>
+</div>
+<script src="/assets/site.js" defer></script>
+<script src="/assets/ai-detector.js" defer></script>
+</body>
+</html>

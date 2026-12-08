@@ -23,5 +23,10 @@
       "destination": "/seo-aeo",
       "permanent": true
     }
-  ]
+  ],
+  "functions": {
+    "api/detect.js": {
+      "maxDuration": 60
+    }
+  }
 }
