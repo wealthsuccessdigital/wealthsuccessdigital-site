@@ -61,8 +61,11 @@ module.exports = async (req, res) => {
           fraction_ai: result.fraction_ai,
           fraction_ai_assisted: result.fraction_ai_assisted,
           fraction_human: result.fraction_human,
+          // Segment positions index into this text, which Pangram may have normalised.
+          text: result.text,
           segments: (result.windows || []).map((w) => ({
-            text: w.text,
+            start: w.start_index,
+            end: w.end_index,
             label: w.label,
             confidence: w.confidence,
           })),
