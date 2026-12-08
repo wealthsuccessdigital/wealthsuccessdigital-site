@@ -3,7 +3,7 @@ const crypto = require('crypto');
 
 const API = 'https://text.external-api.pangram.com';
 const MIN_WORDS = 50;
-const MAX_WORDS = 2000;
+const MAX_WORDS = 3000;
 
 const hash = (s) => crypto.createHash('sha256').update(String(s)).digest();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

@@ -7,7 +7,7 @@
 
   form.elements.text.addEventListener('input', function () {
     var t = this.value.trim();
-    count.textContent = (t ? t.split(/\s+/).length : 0) + ' words (50 to 2,000)';
+    count.textContent = (t ? t.split(/\s+/).length : 0) + ' words (50 to 3,000)';
   });
 
   function el(tag, text, style) {
